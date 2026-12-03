@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 150" width="150" height="150" role="img" aria-label="Bangding Technology icon">
+  <title>Bangding Technology icon</title>
+  <rect x="0" y="0" width="150" height="150" rx="26" fill="#0D1620"/>
+  <rect x="3" y="3" width="144" height="144" rx="23" fill="none" stroke="#2F9BD6" stroke-width="4"/>
+  <g stroke="#2F9BD6" stroke-width="6" stroke-linecap="round" opacity="0.95">
+    <path d="M75 75 L75 16"/><path d="M75 75 L127 46"/><path d="M75 75 L127 104"/>
+    <path d="M75 75 L75 134"/><path d="M75 75 L23 104"/><path d="M75 75 L23 46"/>
+  </g>
+  <g stroke="#5CB8E8" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M75 30 L64 21 M75 30 L86 21"/><path d="M115 53 L116 40 M115 53 L127 55"/>
+    <path d="M115 97 L127 95 M115 97 L116 110"/><path d="M75 120 L64 129 M75 120 L86 129"/>
+    <path d="M35 97 L23 95 M35 97 L34 110"/><path d="M35 53 L34 40 M35 53 L23 55"/>
+  </g>
+  <path d="M44 34 H60 V116 H44 Z" fill="#FFFFFF"/>
+  <path d="M60 34 H92 L106 48 V62 L92 76 H60 Z" fill="#FFFFFF"/>
+  <path d="M60 48 H88 L94 54 V56 L88 62 H60 Z" fill="#0D1620"/>
+  <path d="M60 76 H96 L110 90 V104 L96 116 H60 Z" fill="#FFFFFF"/>
+  <path d="M60 90 H92 L98 96 V100 L92 104 H60 Z" fill="#0D1620"/>
+</svg>

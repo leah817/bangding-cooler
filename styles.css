@@ -99,6 +99,11 @@ ul { list-style: none; }
   text-transform: uppercase;
   margin-top: 3px;
 }
+.brand-logo {
+  height: 46px;
+  width: auto;
+  display: block;
+}
 .main-nav { display: flex; align-items: center; gap: 34px; }
 .main-nav a {
   color: var(--text-muted);
