@@ -1,7 +1,7 @@
 /* Bangding Technology - shared scripts */
 
 // ---- WhatsApp configuration ----
-// 号码来自产品规格表: Mobile/WhatsApp/WeChat: 86 13549823119
+// WhatsApp number kept in link only (not displayed on page)
 var WHATSAPP_NUMBER = '8613549823119';
 var WHATSAPP_URL = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' +
   encodeURIComponent('Hello Bangding Technology, I would like to know more about your products.');
@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var subject = fd.get('subject') || '';
       var message = fd.get('message') || '';
       var body = 'Name: ' + name + '%0D%0AEmail: ' + email + '%0D%0A%0D%0A' + message;
-      window.location.href = 'mailto:leah@bangdingtech.cn?subject=' +
+      window.location.href = 'mailto:sales@bangdingtech.cn?subject=' +
         encodeURIComponent('Website inquiry: ' + subject) + '&body=' + body;
       var success = document.getElementById('formSuccess');
       if (success) success.style.display = 'block';
