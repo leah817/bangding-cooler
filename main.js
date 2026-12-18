@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var subject = fd.get('subject') || '';
       var message = fd.get('message') || '';
       var body = 'Name: ' + name + '%0D%0AEmail: ' + email + '%0D%0A%0D%0A' + message;
-      window.location.href = 'mailto:sales@bangdingtech.cn?subject=' +
+      window.location.href = 'mailto:sales@bangdingcooler.com?subject=' +
         encodeURIComponent('Website inquiry: ' + subject) + '&body=' + body;
       var success = document.getElementById('formSuccess');
       if (success) success.style.display = 'block';
